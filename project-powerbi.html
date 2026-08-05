@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Power BI Sales Dashboard — Rustam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">rustam<span class="dot">.</span>data</a>
+      <nav class="nav__links">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="resume.html" class="btn btn--ghost">Résumé</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener" class="btn btn--solid">Get in touch</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ CASE STUDY ============ -->
+  <section class="detail-page">
+    <div class="section-inner">
+
+      <a href="index.html#projects" class="detail-back">← Back to projects</a>
+
+      <div class="detail-header">
+        <div class="project-card__top">
+          <span class="tag">2025</span>
+          <span class="status"><span class="status__dot"></span>Documented</span>
+        </div>
+        <h1>Power BI Sales Dashboard</h1>
+        <p class="detail-header__tagline">
+          A KPI dashboard that lets stakeholders explore revenue, sales, and
+          regional performance themselves — no manual report requests needed.
+        </p>
+        <div class="stack">
+          <span>Power BI</span><span>SQL</span><span>Excel</span>
+        </div>
+      </div>
+
+      <div class="detail-media">
+        <div class="shot__chrome">
+          <span class="chart-card__dot"></span>
+          <span class="chart-card__dot"></span>
+          <span class="chart-card__dot"></span>
+          <span class="chart-card__label">sales_dashboard.pbix</span>
+        </div>
+        <!-- TODO: add a real screenshot at assets/project-powerbi.png, then
+             add style="background-image: url('assets/project-powerbi.png')" to the div below -->
+        <div class="shot">
+          <div class="shot__fallback"><p>Add a screenshot at<br /><code>assets/project-powerbi.png</code></p></div>
+        </div>
+      </div>
+
+      <div class="detail-body">
+        <div class="detail-content">
+
+          <h2>Overview</h2>
+          <p>
+            Business stakeholders needed a way to track revenue, sales, and regional
+            performance without pinging someone for a fresh report every time. This
+            dashboard was built to answer that on its own.
+          </p>
+
+          <h2>What I did</h2>
+          <ul>
+            <li>Built a Power BI dashboard tracking KPIs including total revenue, monthly sales, and regional performance.</li>
+            <li>Wrote SQL queries to pull and join data from multiple tables into a single reporting dataset.</li>
+            <li>Added slicers and filters for region, product category, and month — so users can explore without manual effort.</li>
+            <li>Used Excel for initial data cleaning and validation before importing into Power BI.</li>
+            <li>Delivered an interactive dashboard to support business reporting and stakeholder decision-making.</li>
+          </ul>
+
+          <h2>Result</h2>
+          <p>
+            <!-- TODO: add a closing takeaway in your own words if you'd like -->
+            Stakeholders can now slice revenue and sales data by region, category,
+            or month themselves, cutting down on ad-hoc reporting requests.
+          </p>
+
+        </div>
+
+        <aside class="detail-side">
+          <div class="detail-side__block">
+            <p class="detail-side__label">Links</p>
+            <!-- TODO: replace with your GitHub link or a PDF export link -->
+            <a href="#" target="_blank" rel="noopener" class="btn btn--ghost">Source ↗</a>
+          </div>
+          <div class="detail-side__block">
+            <p class="detail-side__label">Stack</p>
+            <div class="stack">
+              <span>Power BI</span><span>SQL</span><span>Excel</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="section-inner footer__inner">
+      <span>© <span id="year"></span> Rustam</span>
+      <div class="footer__links">
+        <a href="https://github.com/RustamPoonia" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/rustam-poonia" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

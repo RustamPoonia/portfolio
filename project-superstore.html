@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Superstore Sales Performance Analysis — Rustam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">rustam<span class="dot">.</span>data</a>
+      <nav class="nav__links">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="resume.html" class="btn btn--ghost">Résumé</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener" class="btn btn--solid">Get in touch</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ CASE STUDY ============ -->
+  <section class="detail-page">
+    <div class="section-inner">
+
+      <a href="index.html#projects" class="detail-back">← Back to projects</a>
+
+      <div class="detail-header">
+        <div class="project-card__top">
+          <span class="tag">2025</span>
+          <span class="status"><span class="status__dot"></span>Documented</span>
+        </div>
+        <h1>Superstore Sales Performance Analysis</h1>
+        <p class="detail-header__tagline">
+          Turning 5,000+ raw retail sales records into a clear read on where the
+          revenue actually comes from.
+        </p>
+        <div class="stack">
+          <span>Python</span><span>pandas</span><span>SQL</span><span>Matplotlib</span><span>Seaborn</span><span>Jupyter</span>
+        </div>
+      </div>
+
+      <div class="detail-media">
+        <div class="shot__chrome">
+          <span class="chart-card__dot"></span>
+          <span class="chart-card__dot"></span>
+          <span class="chart-card__dot"></span>
+          <span class="chart-card__label">superstore_analysis.ipynb</span>
+        </div>
+        <!-- TODO: add a real screenshot at assets/project-superstore.png, then
+             add style="background-image: url('assets/project-superstore.png')" to the div below -->
+        <div class="shot">
+          <div class="shot__fallback"><p>Add a screenshot at<br /><code>assets/project-superstore.png</code></p></div>
+        </div>
+      </div>
+
+      <div class="detail-body">
+        <div class="detail-content">
+
+          <h2>Overview</h2>
+          <p>
+            A retail sales dataset with 5,000+ records needed cleaning and analysis
+            to answer a simple question: where is the revenue actually coming from,
+            and what does that mean for inventory and stocking decisions?
+          </p>
+
+          <h2>What I did</h2>
+          <ul>
+            <li>Analyzed 5,000+ sales records to identify monthly revenue trends, best-selling products, and seasonal demand patterns.</li>
+            <li>Cleaned and transformed raw data with Pandas — handling missing values and duplicates across 12 columns.</li>
+            <li>Found that the top 5 products contributed nearly 40% of total revenue, pointing to where inventory focus should go.</li>
+            <li>Built bar charts, line plots, and heatmaps with Matplotlib and Seaborn to present the findings clearly.</li>
+          </ul>
+
+          <h2>Result</h2>
+          <p>
+            <!-- TODO: add a closing takeaway in your own words if you'd like -->
+            A clear, chart-backed view of which products and months drive the bulk
+            of revenue — the kind of finding that directly informs inventory and
+            marketing priorities.
+          </p>
+
+        </div>
+
+        <aside class="detail-side">
+          <div class="detail-side__block">
+            <p class="detail-side__label">Links</p>
+            <!-- TODO: replace with your actual GitHub repo link -->
+            <a href="https://github.com/RustamPoonia/superstore-sales-analysis" target="_blank" rel="noopener" class="btn btn--ghost">Source ↗</a>
+          </div>
+          <div class="detail-side__block">
+            <p class="detail-side__label">Stack</p>
+            <div class="stack">
+              <span>Python</span><span>pandas</span><span>SQL</span><span>Matplotlib</span><span>Seaborn</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="section-inner footer__inner">
+      <span>© <span id="year"></span> Rustam</span>
+      <div class="footer__links">
+        <a href="https://github.com/RustamPoonia" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/rustam-poonia" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

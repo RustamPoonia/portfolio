@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rustam — Data Analyst</title>
+  <meta name="description" content="Rustam — Data Analyst. SQL, Python, Power BI, Tableau." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo">rustam<span class="dot">.</span>data</a>
+      <nav class="nav__links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="resume.html" class="btn btn--ghost">Résumé</a>
+        <!-- TODO: replace with your email -->
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener" class="btn btn--solid">Get in touch</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="pulse"></span>Open to Data Analyst roles</p>
+        <h1 class="hero__headline">
+          I turn <span class="hl">messy rows</span><br />
+          into decisions <br />
+          people <span class="hl">actually make.</span>
+        </h1>
+        <p class="hero__sub">
+          <!-- TODO: tweak this bio to your voice -->
+          B.Tech AI grad based near Gurgaon. I clean, model, and visualize data with
+          SQL, Python, and Power BI — currently looking for Data Analyst roles where
+          structured thinking meets real business questions.
+        </p>
+        <div class="hr-stats">
+          <p class="hr-stats__title"><span class="hr-stats__dot"></span>HackerRank Ratings</p>
+          <div class="hr-badges">
+            <!-- TODO: replace # with your actual HackerRank profile link for all three -->
+            <a href="#" target="_blank" rel="noopener" class="hr-badge hr-badge--top">
+              <svg class="hr-badge__hex" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" />
+              </svg>
+              <span class="hr-badge__label">SQL</span>
+              <span class="hr-badge__stars">★★★★★</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="hr-badge">
+              <svg class="hr-badge__hex" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" />
+              </svg>
+              <span class="hr-badge__label">Java</span>
+              <span class="hr-badge__stars">★★★★</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="hr-badge">
+              <svg class="hr-badge__hex" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" />
+              </svg>
+              <span class="hr-badge__label">Python</span>
+              <span class="hr-badge__stars">★★★</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--solid btn--lg">See the work →</a>
+          <a href="resume.html" class="btn btn--text">Résumé ↗</a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <span class="chart-card__dot"></span>
+            <span class="chart-card__dot"></span>
+            <span class="chart-card__dot"></span>
+            <span class="chart-card__label">query_result.csv</span>
+          </div>
+          <div class="chart-card__body">
+            <div class="bars" id="bars">
+              <span class="bar" style="--h:22%"></span>
+              <span class="bar" style="--h:38%"></span>
+              <span class="bar" style="--h:31%"></span>
+              <span class="bar" style="--h:55%"></span>
+              <span class="bar" style="--h:47%"></span>
+              <span class="bar bar--hl" style="--h:82%"></span>
+              <span class="bar" style="--h:60%"></span>
+            </div>
+            <div class="chart-card__formula">↳ SUM(insight) = <strong>+18.4%</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="projects" id="projects">
+    <div class="section-inner">
+      <p class="section-eyebrow">Projects</p>
+      <h2 class="section-title">Things I've analyzed, end to end.</h2>
+      <p class="section-desc">
+        Each one goes from raw data to a decision-ready view — documented, and open to read.
+      </p>
+
+      <div class="project-list">
+
+        <article class="project-row" data-href="project-superstore.html">
+          <div class="project-row__media">
+            <div class="shot__chrome">
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__label">superstore_analysis.ipynb</span>
+            </div>
+            <!-- TODO: put a real screenshot at assets/project-superstore.png, then
+                 add style="background-image: url('assets/project-superstore.png')"
+                 to the div below and delete the fallback text -->
+            <div class="shot">
+              <div class="shot__fallback"><p>Add a screenshot at<br /><code>assets/project-superstore.png</code></p></div>
+            </div>
+          </div>
+          <div class="project-row__content">
+            <div class="project-card__top">
+              <span class="tag">2025</span>
+              <span class="status"><span class="status__dot"></span>Documented</span>
+            </div>
+            <h3>Superstore Sales Performance Analysis</h3>
+            <p class="project-card__desc">
+              Analyzed 5,000+ retail sales records to surface monthly revenue trends,
+              best-selling products, and seasonal demand patterns — cleaning 12 columns
+              of raw data along the way.
+            </p>
+            <div class="stack">
+              <span>Python</span><span>pandas</span><span>SQL</span><span>Matplotlib</span><span>Seaborn</span>
+            </div>
+            <div class="project-card__links">
+              <!-- TODO: replace with your actual GitHub repo link -->
+              <a href="https://github.com/RustamPoonia/superstore-sales-analysis" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-row" data-href="project-powerbi.html">
+          <div class="project-row__media">
+            <div class="shot__chrome">
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__label">sales_dashboard.pbix</span>
+            </div>
+            <!-- TODO: put a real screenshot at assets/project-powerbi.png, then
+                 add style="background-image: url('assets/project-powerbi.png')"
+                 to the div below and delete the fallback text -->
+            <div class="shot">
+              <div class="shot__fallback"><p>Add a screenshot at<br /><code>assets/project-powerbi.png</code></p></div>
+            </div>
+          </div>
+          <div class="project-row__content">
+            <div class="project-card__top">
+              <span class="tag">2025</span>
+              <span class="status"><span class="status__dot"></span>Documented</span>
+            </div>
+            <h3>Power BI Sales Dashboard</h3>
+            <p class="project-card__desc">
+              Built a KPI dashboard tracking total revenue, monthly sales, and regional
+              performance — with slicers for region, category, and month, so stakeholders
+              can explore without touching the underlying data.
+            </p>
+            <div class="stack">
+              <span>Power BI</span><span>SQL</span><span>Excel</span>
+            </div>
+            <div class="project-card__links">
+              <!-- TODO: replace with your GitHub link or a PDF export link -->
+              <a href="#" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-row project-row--empty">
+          <div class="project-row__content">
+            <span class="tag">TODO</span>
+            <h3>Add your next project</h3>
+            <p class="project-card__desc">
+              Copy one of the rows above, swap the title, screenshot, description, stack tags, and link.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills" id="skills">
+    <div class="section-inner">
+      <p class="section-eyebrow">Skills</p>
+      <h2 class="section-title">What I build with.</h2>
+
+      <div class="tools__grid">
+        <div class="tools__col">
+          <p class="tools__label">Languages</p>
+          <div class="stack"><span>Python</span><span>Java</span><span>SQL</span></div>
+        </div>
+        <div class="tools__col">
+          <p class="tools__label">Data Analysis</p>
+          <div class="stack"><span>pandas</span><span>NumPy</span><span>Excel (Pivot Tables, VLOOKUP)</span></div>
+        </div>
+        <div class="tools__col">
+          <p class="tools__label">Visualization</p>
+          <div class="stack"><span>Power BI</span><span>Tableau (Basic)</span><span>Matplotlib</span><span>Seaborn</span></div>
+        </div>
+        <div class="tools__col">
+          <p class="tools__label">Databases</p>
+          <div class="stack"><span>MySQL</span><span>MongoDB</span></div>
+        </div>
+        <div class="tools__col">
+          <p class="tools__label">Dev Tools</p>
+          <div class="stack"><span>Git</span><span>GitHub</span><span>Jupyter Notebook</span><span>Postman</span><span>Maven</span></div>
+        </div>
+      </div>
+
+      <div class="tools__concepts">
+        <p class="tools__label">Analytics concepts</p>
+        <div class="stack">
+          <span>Data Cleaning</span><span>EDA</span><span>KPI Reporting</span>
+          <span>Dashboard Development</span><span>Data Validation</span>
+          <span>Trend Analysis</span><span>Business Reporting</span>
+          <span>ETL/ELT</span><span>Business Intelligence</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="section-inner">
+
+      <div class="about__top">
+        <div class="about__photo">
+          <img src="assets/profile.png" alt="Portrait of Rustam" />
+        </div>
+        <div class="about__text">
+          <p class="section-eyebrow">About</p>
+          <h2 class="section-title">A bit about me.</h2>
+          <p>
+            <!-- TODO: personalize this paragraph -->
+            I'm Rustam, a B.Tech in Artificial Intelligence graduate based near Gurgaon. After
+            spending time on the software engineering side, I found I enjoy the data
+            side more — finding the story inside a spreadsheet and turning it into
+            something a business can actually act on.
+          </p>
+          <div class="about__cta">
+            <!-- TODO: replace with your real links -->
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener" class="btn btn--solid">Email me</a>
+            <a href="https://www.linkedin.com/in/rustam-poonia" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="now">
+        <p class="section-eyebrow">Now</p>
+        <ul class="now__list">
+          <!-- TODO: swap these for your real current focus items -->
+          <li>Looking for Data Analyst / DA-Apprentice roles</li>
+          <li>Building out a Power BI + SQL portfolio, one project at a time</li>
+          <li>B.Tech in Artificial Intelligence, CGPA 8.2 — B.K. Birla Institute of Engineering and Technology</li>
+        </ul>
+      </div>
+
+      <div class="hr-certs">
+        <p class="section-eyebrow"><span class="hr-stats__dot"></span>HackerRank Certifications</p>
+        <div class="hr-badges">
+          <!-- TODO: replace # with your actual HackerRank profile link for all three -->
+          <a href="#" target="_blank" rel="noopener" class="hr-badge hr-badge--top">
+            <svg class="hr-badge__hex" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" />
+            </svg>
+            <span class="hr-badge__label">SQL</span>
+            <span class="hr-badge__stars">★★★★★</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="hr-badge">
+            <svg class="hr-badge__hex" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" />
+            </svg>
+            <span class="hr-badge__label">Java</span>
+            <span class="hr-badge__stars">★★★★</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="hr-badge">
+            <svg class="hr-badge__hex" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" />
+            </svg>
+            <span class="hr-badge__label">Python</span>
+            <span class="hr-badge__stars">★★★</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="section-inner footer__inner">
+      <span>© <span id="year"></span> Rustam</span>
+      <div class="footer__links">
+        <!-- TODO: replace with your real links -->
+        <a href="https://github.com/RustamPoonia" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/rustam-poonia" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

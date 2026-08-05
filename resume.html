@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Résumé — Rustam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">rustam<span class="dot">.</span>data</a>
+      <nav class="nav__links">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener" class="btn btn--solid">Get in touch</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ RESUME ============ -->
+  <section class="resume-page">
+    <div class="section-inner">
+      <div class="resume-page__header">
+        <div>
+          <p class="section-eyebrow">Résumé</p>
+          <h1 class="section-title">Rustam</h1>
+          <p class="resume-page__sub">
+            Data Analyst — SQL, Python, Power BI. The full document is below,
+            and the PDF is one tap away.
+          </p>
+        </div>
+        <div class="resume-page__actions">
+          <!-- TODO: add your resume PDF at assets/resume.pdf -->
+          <a href="assets/resume.pdf" download class="btn btn--solid">↓ Download PDF</a>
+          <a href="assets/resume.pdf" target="_blank" rel="noopener" class="btn btn--text">Open in new tab ↗</a>
+        </div>
+      </div>
+
+      <div class="resume-embed">
+        <!-- TODO: once assets/resume.pdf exists, this preview will render automatically -->
+        <embed src="assets/resume.pdf" type="application/pdf" class="resume-embed__frame" />
+        <div class="resume-embed__fallback">
+          <p>Add your PDF at <code>assets/resume.pdf</code> to see the preview here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="section-inner footer__inner">
+      <span>© <span id="year"></span> Rustam</span>
+      <div class="footer__links">
+        <!-- TODO: replace with your real links -->
+        <a href="https://github.com/RustamPoonia" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/rustam-poonia" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
