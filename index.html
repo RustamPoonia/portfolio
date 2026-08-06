@@ -22,7 +22,7 @@
         <a href="#about">About</a>
       </nav>
       <div class="nav__cta">
-        <a href="resume.html" class="btn btn--ghost">Résumé</a>
+        <a href="resume.html" class="btn btn--ghost">Resume</a>
         <!-- TODO: replace with your email -->
         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener" class="btn btn--solid">Get in touch</a>
       </div>
@@ -77,7 +77,7 @@
         </div>
         <div class="hero__actions">
           <a href="#projects" class="btn btn--solid btn--lg">See the work →</a>
-          <a href="resume.html" class="btn btn--text">Résumé ↗</a>
+          <a href="resume.html" class="btn btn--text">Resume ↗</a>
         </div>
       </div>
 
@@ -134,7 +134,7 @@
           </div>
           <div class="project-row__content">
             <div class="project-card__top">
-              <span class="tag">2025</span>
+              <span class="tag">2026</span>
               <span class="status"><span class="status__dot"></span>Documented</span>
             </div>
             <h3>E-Commerce Sales Analysis — Indian Retail (2023–2025)</h3>
@@ -159,8 +159,41 @@
             </div>
           </div>
         </article>
+        
 
-        <article class="project-row" data-href="project-superstore.html">
+        <article class="project-row" data-href="project-powerbi1.html">
+          <div class="project-row__media">
+            <div class="shot__chrome">
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__label">uber_bookings.pbix</span>
+            </div>
+            <div class="shot" style="background-image: url('assets/project-powerbi1.png')"></div>
+          </div>
+          <div class="project-row__content">
+            <div class="project-card__top">
+              <span class="tag">2026</span>
+              <span class="status"><span class="status__dot"></span>Documented</span>
+            </div>
+            <h3>Uber Ride Bookings Dashboard</h3>
+            <p class="project-card__desc">
+              Interactive 3-page Power BI dashboard tracking ride status, revenue, and
+              vehicle-type performance — custom DAX measures (cancellation rate,
+              completed-vs-lost bookings) keep KPIs accurate under any filter combination,
+              not raw column dumps.
+            </p>
+            <div class="stack">
+              <span>Power BI</span><span>DAX</span><span>Data Modeling</span><span>Excel</span>
+            </div>
+            <div class="project-card__links">
+              <!-- TODO: replace with your GitHub link or a PDF export link -->
+              <a href="#" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-row project-row--featured" data-href="project-superstore.html">
           <div class="project-row__media">
             <div class="shot__chrome">
               <span class="chart-card__dot"></span>
@@ -168,16 +201,57 @@
               <span class="chart-card__dot"></span>
               <span class="chart-card__label">superstore_analysis.ipynb</span>
             </div>
-            <!-- TODO: put a real screenshot at assets/project-superstore.png, then
-                 add style="background-image: url('assets/project-superstore.png')"
+            <!-- TODO: put a real screenshot at assets/project-ecommerce.png, then
+                 add style="background-image: url('assets/project-ecommerce.png')"
                  to the div below and delete the fallback text -->
+            <div class="shot">
+              <div class="shot__fallback"><p>Add a screenshot at<br /><code>assets/project-ecommerce.png</code></p></div>
+            </div>
+          </div>
+          <div class="project-row__content">
+            <div class="project-card__top">
+              <span class="tag">2026</span>
+              <span class="status"><span class="status__dot"></span>Documented</span>
+            </div>
+            <h3>Superstore Sales Performance Analysis</h3>
+            <p class="project-card__desc">
+              Analyzed 5,000+ retail sales records to surface monthly revenue trends,
+              best-selling products, and seasonal demand patterns — cleaning 12 columns
+              of raw data along the way.
+            </p>
+            <div class="proof-stats">
+              <div class="proof-stats__item"><span>~5,000+</span>transactions</div>
+              <!-- <div class="proof-stats__item"><span>3 yrs</span>2023–2025</div> -->
+              <div class="proof-stats__item"><span>23 </span>business attributes</div>
+              <div class="proof-stats__item"><span>12</span>columns cleaned</div>
+            </div>
+            <div class="stack">
+              <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span>
+            </div>
+            <div class="project-card__links">
+              <!-- TODO: replace with your actual GitHub repo link -->
+              <a href="https://github.com/RustamPoonia/superstore-sales-analysis" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+        <!-- <article class="project-row" data-href="project-superstore.html">
+          <div class="project-row__media">
+            <div class="shot__chrome">
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__dot"></span>
+              <span class="chart-card__label">superstore_analysis.ipynb</span>
+            </div>
+             TODO: put a real screenshot at assets/project-superstore.png, then
+                 add style="background-image: url('assets/project-superstore.png')"
+                 to the div below and delete the fallback text 
             <div class="shot">
               <div class="shot__fallback"><p>Add a screenshot at<br /><code>assets/project-superstore.png</code></p></div>
             </div>
           </div>
           <div class="project-row__content">
             <div class="project-card__top">
-              <span class="tag">2025</span>
+              <span class="tag">2026</span>
               <span class="status"><span class="status__dot"></span>Documented</span>
             </div>
             <h3>Superstore Sales Performance Analysis</h3>
@@ -190,47 +264,11 @@
               <span>Python</span><span>pandas</span><span>SQL</span><span>Matplotlib</span><span>Seaborn</span>
             </div>
             <div class="project-card__links">
-              <!-- TODO: replace with your actual GitHub repo link -->
+               TODO: replace with your actual GitHub repo link 
               <a href="https://github.com/RustamPoonia/superstore-sales-analysis" target="_blank" rel="noopener">Source ↗</a>
             </div>
           </div>
-        </article>
-
-        <article class="project-row" data-href="project-powerbi.html">
-          <div class="project-row__media">
-            <div class="shot__chrome">
-              <span class="chart-card__dot"></span>
-              <span class="chart-card__dot"></span>
-              <span class="chart-card__dot"></span>
-              <span class="chart-card__label">sales_dashboard.pbix</span>
-            </div>
-            <!-- TODO: put a real screenshot at assets/project-powerbi.png, then
-                 add style="background-image: url('assets/project-powerbi.png')"
-                 to the div below and delete the fallback text -->
-            <div class="shot">
-              <div class="shot__fallback"><p>Add a screenshot at<br /><code>assets/project-powerbi.png</code></p></div>
-            </div>
-          </div>
-          <div class="project-row__content">
-            <div class="project-card__top">
-              <span class="tag">2025</span>
-              <span class="status"><span class="status__dot"></span>Documented</span>
-            </div>
-            <h3>Power BI Sales Dashboard</h3>
-            <p class="project-card__desc">
-              Built a KPI dashboard tracking total revenue, monthly sales, and regional
-              performance — with slicers for region, category, and month, so stakeholders
-              can explore without touching the underlying data.
-            </p>
-            <div class="stack">
-              <span>Power BI</span><span>SQL</span><span>Excel</span>
-            </div>
-            <div class="project-card__links">
-              <!-- TODO: replace with your GitHub link or a PDF export link -->
-              <a href="#" target="_blank" rel="noopener">Source ↗</a>
-            </div>
-          </div>
-        </article>
+        </article>  -->
 
         <article class="project-row project-row--empty">
           <div class="project-row__content">
@@ -268,13 +306,23 @@
         <div class="tools__col">
           <p class="tools__label">Databases</p>
           <div class="stack"><span>MySQL</span><span>MongoDB</span></div>
+          <p class="tools__label">AI Tools</p>
+          <div class="stack"><span>ChatGPT</span><span>Claude</span></div>
         </div>
         <div class="tools__col">
           <p class="tools__label">Dev Tools</p>
-          <div class="stack"><span>Git</span><span>GitHub</span><span>Jupyter Notebook</span><span>Postman</span><span>Maven</span></div>
+          <div class="stack"><span>Git</span><span>GitHub</span><span>Jupyter Notebook</span><span>Postman</span></div>
         </div>
       </div>
-
+ <div class="tools__concepts">
+        <p class="tools__label">Backend & API</p>
+        <div class="stack">
+          <span>Java 8+</span><span>Spring boot</span><span>Spring Security</span>
+          <span>Spring AI</span><span>Spring Data JPA</span>
+          <span>RESTapi</span><span>API Integration</span>
+          <span>DB Configuration </span><span>Deploy</span><span>Maven</span>
+        </div>
+      </div>
       <div class="tools__concepts">
         <p class="tools__label">Analytics concepts</p>
         <div class="stack">
@@ -309,6 +357,8 @@
             <!-- TODO: replace with your real links -->
             <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener" class="btn btn--solid">Email me</a>
             <a href="https://www.linkedin.com/in/rustam-poonia" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn ↗</a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener" class="btn btn--solid">Call   me</a>
+
           </div>
         </div>
       </div>

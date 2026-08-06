@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uber Ride Bookings Dashboard — Rustam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">rustam<span class="dot">.</span>data</a>
+      <nav class="nav__links">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="resume.html" class="btn btn--ghost">Résumé</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener" class="btn btn--solid">Get in touch</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ CASE STUDY ============ -->
+  <section class="detail-page">
+    <div class="section-inner">
+
+      <a href="index.html#projects" class="detail-back">← Back to projects</a>
+
+      <div class="detail-header">
+        <div class="project-card__top">
+          <span class="tag">2025</span>
+          <span class="status"><span class="status__dot"></span>Documented</span>
+        </div>
+        <h1>Uber Ride Bookings Dashboard</h1>
+        <p class="detail-header__tagline">
+          A 3-page interactive Power BI dashboard analyzing Uber ride bookings across
+          status, revenue, and vehicle type — built to help a transport/logistics
+          operation track performance at a glance.
+        </p>
+        <div class="proof-stats">
+          <div class="proof-stats__item"><span>149K</span>total bookings</div>
+          <div class="proof-stats__item"><span>51.85M</span>revenue tracked</div>
+          <div class="proof-stats__item"><span>93K</span>completed rides</div>
+          <div class="proof-stats__item"><span>3</span>report pages</div>
+        </div>
+        <div class="stack">
+          <span>Power BI</span><span>DAX</span><span>Data Modeling</span>
+        </div>
+      </div>
+
+      <div class="detail-media">
+        <div class="shot__chrome">
+          <span class="chart-card__dot"></span>
+          <span class="chart-card__dot"></span>
+          <span class="chart-card__dot"></span>
+          <span class="chart-card__label">uber_bookings.pbix</span>
+        </div>
+        <div class="shot" style="background-image: url('assets/project-powerbi.png')"></div>
+      </div>
+
+      <div class="detail-body">
+        <div class="detail-content">
+
+          <h2>Overview</h2>
+          <p>
+            An interactive 3-page Power BI dashboard analyzing Uber ride booking data
+            across ride status, revenue, and vehicle type — built to help a
+            transport/logistics operation track performance at a glance without
+            digging through raw tables.
+          </p>
+
+          <h2>What I did</h2>
+          <ul>
+            <li><strong>Overview page</strong> — top-line KPIs (total bookings, completed/cancelled/incomplete counts, booking value, total &amp; average trip distance) with donut-chart breakdowns of ride outcomes and a time-series trend view by month/quarter.</li>
+            <li><strong>Vehicle Analysis page</strong> — revenue and booking performance segmented by vehicle type, with a comparison table and bar chart ranking vehicle types by revenue.</li>
+            <li><strong>Interactive filtering</strong> — slicers for vehicle type, pickup location, and drop location, so users can drill into any segment of the business.</li>
+            <li><strong>DAX-driven metrics</strong> — custom measures (cancellation rate, completed-vs-lost bookings, distance aggregations) instead of raw column dumps, so KPIs stay accurate under any filter combination.</li>
+          </ul>
+
+          <h2>Skills demonstrated</h2>
+          <p>
+            Data modeling, DAX measure design, KPI card design, interactive slicers,
+            multi-page report navigation, and business-metric storytelling —
+            presenting completed vs. cancelled vs. lost bookings as a funnel rather
+            than isolated numbers.
+          </p>
+
+        </div>
+
+        <aside class="detail-side">
+          <div class="detail-side__block">
+            <p class="detail-side__label">Links</p>
+            <!-- TODO: replace with your GitHub link or a PDF export link -->
+            <a href="#" target="_blank" rel="noopener" class="btn btn--ghost">Source ↗</a>
+          </div>
+          <div class="detail-side__block">
+            <p class="detail-side__label">Stack</p>
+            <div class="stack">
+              <span>Power BI</span><span>DAX</span><span>Data Modeling</span>
+            </div>
+          </div>
+          <div class="detail-side__block">
+            <p class="detail-side__label">Key metrics</p>
+            <p class="detail-side__text">149K total bookings · 93K completed · 37K cancelled · 19K incomplete · 4.40 avg customer rating</p>
+          </div>
+        </aside>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="section-inner footer__inner">
+      <span>© <span id="year"></span> Rustam</span>
+      <div class="footer__links">
+        <a href="https://github.com/RustamPoonia" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/rustam-poonia" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rustampoonia@gmail.com" target="_blank" rel="noopener">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
